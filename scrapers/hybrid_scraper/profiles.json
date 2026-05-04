@@ -1,0 +1,53 @@
+[
+  {
+    "name": "Giulia",
+    "surname": "Neri",
+    "gender": "F",
+    "birth_date": "1988-07-22",
+    "driver_age": 36,
+    "address": {
+      "street": "Via Roma 42",
+      "city": "Milano",
+      "zipcode": "20121"
+    },
+    "email": "giulia.neri@example.com",
+    "phone": "+39 333 1112233",
+    "vehicle_year": 2024,
+    "vehicle_brand": "VW",
+    "vehicle_model": "GOLF"
+  },
+  {
+    "name": "Marco",
+    "surname": "Ferrari",
+    "gender": "M",
+    "birth_date": "1995-02-10",
+    "driver_age": 30,
+    "address": {
+      "street": "Via Napoli 15",
+      "city": "Roma",
+      "zipcode": "00100"
+    },
+    "email": "marco.ferrari@example.com",
+    "phone": "+39 333 4445566",
+    "vehicle_year": 2023,
+    "vehicle_brand": "PEUGEOT",
+    "vehicle_model": "208"
+  },
+  {
+    "name": "Elena",
+    "surname": "Conti",
+    "gender": "F",
+    "birth_date": "1982-09-05",
+    "driver_age": 42,
+    "address": {
+      "street": "Via Torino 8",
+      "city": "Torino",
+      "zipcode": "10121"
+    },
+    "email": "elena.conti@example.com",
+    "phone": "+39 333 7778899",
+    "vehicle_year": 2024,
+    "vehicle_brand": "FIAT",
+    "vehicle_model": "PANDA"
+  }
+]

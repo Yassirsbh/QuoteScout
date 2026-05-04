@@ -1,0 +1,110 @@
+[
+  {
+    "id_profile": "fr_001",
+    "id_company": "2",
+
+    "dsc_zip_code": "75008",
+    "city": "Paris",
+
+    "dsc_driver_gender": "male",
+    "num_customer_age": "42",
+    "BirthdayDate": "1982-04-18",
+    "LicenseDate": "2000-04-18",
+
+    "car_year": 2024,
+    "car_brand": "PEUGEOT",
+    "car_model": "208",
+    "car_bodytype": "BE5",
+    "car_fueltype": "C",
+
+    "dt_vehicle_year_only": "2022",
+    "dsc_vehicle_maker": "PEUGEOT",
+    "dsc_vehicle_model": "208",
+    "dsc_fuel_type": "Petrol",
+    "num_engine_power_kw": "96",
+
+    "bonus_malus": "0.80",
+    "groupama_vehicle_id": "PEU20822C",
+
+    "dsc_coverage": "base",
+
+    "first_name": "Pierre",
+    "last_name": "Martin",
+    "gender": "M",
+    "email": "pierre.martin@example.fr",
+    "phone": "0634211245",
+    "license_year": "2000"
+  },
+  {
+    "id_profile": "fr_002",
+    "id_company": "2",
+
+    "dsc_zip_code": "69001",
+    "city": "Lyon",
+
+    "dsc_driver_gender": "female",
+    "num_customer_age": "55",
+    "BirthdayDate": "1969-09-30",
+    "LicenseDate": "1987-09-30",
+
+    "car_year": 2024,
+    "car_brand": "PEUGEOT",
+    "car_model": "3008",
+    "car_bodytype": "SUV5",
+    "car_fueltype": "D",
+
+    "dt_vehicle_year_only": "2021",
+    "dsc_vehicle_maker": "PEUGEOT",
+    "dsc_vehicle_model": "3008",
+    "dsc_fuel_type": "Diesel",
+    "num_engine_power_kw": "130",
+
+    "bonus_malus": "0.64",
+    "groupama_vehicle_id": "PEU300821D",
+
+    "dsc_coverage": "full",
+
+    "first_name": "Sophie",
+    "last_name": "Dubois",
+    "gender": "F",
+    "email": "sophie.dubois@example.fr",
+    "phone": "0612345678",
+    "license_year": "1987"
+  },
+  {
+    "id_profile": "fr_003",
+    "id_company": "2",
+
+    "dsc_zip_code": "13001",
+    "city": "Marseille",
+
+    "dsc_driver_gender": "male",
+    "num_customer_age": "31",
+    "BirthdayDate": "1993-12-07",
+    "LicenseDate": "2011-12-07",
+
+    "car_year": 2024,
+    "car_brand": "VW",
+    "car_model": "GOLF",
+    "car_bodytype": "BE5",
+    "car_fueltype": "C",
+
+    "dt_vehicle_year_only": "2023",
+    "dsc_vehicle_maker": "VOLKSWAGEN",
+    "dsc_vehicle_model": "Golf",
+    "dsc_fuel_type": "Petrol",
+    "num_engine_power_kw": "110",
+
+    "bonus_malus": "0.85",
+    "groupama_vehicle_id": "VWGOLF23C",
+
+    "dsc_coverage": "base",
+
+    "first_name": "Lucas",
+    "last_name": "Bernard",
+    "gender": "M",
+    "email": "lucas.bernard@example.fr",
+    "phone": "0698765432",
+    "license_year": "2011"
+  }
+]

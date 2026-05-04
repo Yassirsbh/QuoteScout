@@ -1,0 +1,129 @@
+{
+  "2024": {
+    "PEUGEOT": {
+      "name": "Peugeot",
+      "models": {
+        "208": {
+          "name": "208 II",
+          "body_types": {
+            "BE5": "5-door Hatchback",
+            "BE3": "3-door Hatchback"
+          },
+          "fuel_types": {
+            "C": "Petrol",
+            "D": "Diesel",
+            "E": "Electric"
+          },
+          "characteristics": {
+            "vehicle_type_version": "M1",
+            "code_sra": "PEU20824",
+            "power_hp": 130,
+            "displacement": 1199
+          }
+        },
+        "3008": {
+          "name": "3008 II",
+          "body_types": {
+            "SUV5": "5-door SUV"
+          },
+          "fuel_types": {
+            "C": "Petrol",
+            "D": "Diesel",
+            "H": "Hybrid"
+          },
+          "characteristics": {
+            "vehicle_type_version": "M1",
+            "code_sra": "PEU300824",
+            "power_hp": 180,
+            "displacement": 1598
+          }
+        }
+      }
+    },
+    "FIAT": {
+      "name": "Fiat",
+      "models": {
+        "500": {
+          "name": "500",
+          "body_types": {
+            "HB3": "3-door Hatchback"
+          },
+          "fuel_types": {
+            "C": "Petrol",
+            "E": "Electric"
+          },
+          "characteristics": {
+            "vehicle_type_version": "M1",
+            "code_sra": "FIA50024",
+            "power_hp": 69,
+            "displacement": 999
+          }
+        },
+        "PANDA": {
+          "name": "Panda",
+          "body_types": {
+            "HB5": "5-door Hatchback"
+          },
+          "fuel_types": {
+            "C": "Petrol",
+            "D": "Diesel",
+            "G": "LPG"
+          },
+          "characteristics": {
+            "vehicle_type_version": "M1",
+            "code_sra": "FIAPAN24",
+            "power_hp": 69,
+            "displacement": 999
+          }
+        }
+      }
+    },
+    "VW": {
+      "name": "Volkswagen",
+      "models": {
+        "GOLF": {
+          "name": "Golf VIII",
+          "body_types": {
+            "BE5": "5-door Hatchback",
+            "VA": "Variant"
+          },
+          "fuel_types": {
+            "C": "Petrol",
+            "D": "Diesel",
+            "E": "Electric",
+            "H": "Hybrid"
+          },
+          "characteristics": {
+            "vehicle_type_version": "M1",
+            "code_sra": "VWGOLF24",
+            "power_hp": 150,
+            "displacement": 1498
+          }
+        }
+      }
+    }
+  },
+  "2023": {
+    "PEUGEOT": {
+      "name": "Peugeot",
+      "models": {
+        "208": {
+          "name": "208 II",
+          "body_types": {
+            "BE5": "5-door Hatchback"
+          },
+          "fuel_types": {
+            "C": "Petrol",
+            "D": "Diesel"
+          },
+          "characteristics": {
+            "vehicle_type_version": "M1",
+            "code_sra": "PEU20823",
+            "power_hp": 100,
+            "displacement": 1199
+          }
+        }
+      }
+    }
+  }
+}

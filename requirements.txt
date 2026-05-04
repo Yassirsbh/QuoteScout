@@ -1,0 +1,8 @@
+requests>=2.32.0
+playwright>=1.50.0
+fastapi>=0.115.0
+uvicorn>=0.34.0
+beautifulsoup4>=4.12.0
+tenacity>=9.0.0
+pytest>=8.3.0
+httpx>=0.28.0

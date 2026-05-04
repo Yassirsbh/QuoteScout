@@ -1,0 +1,110 @@
+[
+  {
+    "id_profile": "de_001",
+    "id_company": "1",
+
+    "dsc_zip_code": "10115",
+    "city": "Berlin",
+
+    "dsc_driver_gender": "male",
+    "num_customer_age": "35",
+    "BirthdayDate": "1989-03-22",
+    "LicenseDate": "2007-03-22",
+
+    "dsc_vehicle_maker": "VOLKSWAGEN",
+    "dsc_vehicle_model": "Golf",
+    "dt_vehicle_year_only": "2018",
+    "dsc_fuel_type": "Petrol",
+    "num_engine_power_kw": "85",
+    "hsn": "0603",
+    "tsn": "AMD",
+
+    "BonusMalusMTPL": "5",
+    "AnnualMileage": "12000",
+    "RegistrationDate": "2018-04-10",
+    "DateAcquisition": "2018-04-10",
+
+    "dsc_coverage": "base",
+
+    "License3Years": "Ja",
+    "InsuranceInLast10Years": "Ja",
+    "OtherPeopleDriving": "Nein",
+    "AdditionalDrivers": "Keine",
+    "VehicleUse": "Private",
+    "HowVehicleFinanced": "Eigenfinanziert",
+    "ParkingLot": "Tiefgarage",
+    "Unmarried": "Nein"
+  },
+  {
+    "id_profile": "de_002",
+    "id_company": "1",
+
+    "dsc_zip_code": "80331",
+    "city": "München",
+
+    "dsc_driver_gender": "female",
+    "num_customer_age": "47",
+    "BirthdayDate": "1977-08-14",
+    "LicenseDate": "1995-08-14",
+
+    "dsc_vehicle_maker": "BMW",
+    "dsc_vehicle_model": "3er Limousine",
+    "dt_vehicle_year_only": "2020",
+    "dsc_fuel_type": "Petrol",
+    "num_engine_power_kw": "135",
+    "hsn": "0005",
+    "tsn": "CXA",
+
+    "BonusMalusMTPL": "10",
+    "AnnualMileage": "18000",
+    "RegistrationDate": "2020-06-01",
+    "DateAcquisition": "2020-06-01",
+
+    "dsc_coverage": "full",
+
+    "License3Years": "Ja",
+    "InsuranceInLast10Years": "Ja",
+    "OtherPeopleDriving": "Nein",
+    "AdditionalDrivers": "Keine",
+    "VehicleUse": "Private",
+    "HowVehicleFinanced": "Eigenfinanziert",
+    "ParkingLot": "Tiefgarage",
+    "Unmarried": "Ja"
+  },
+  {
+    "id_profile": "de_003",
+    "id_company": "1",
+
+    "dsc_zip_code": "60313",
+    "city": "Frankfurt am Main",
+
+    "dsc_driver_gender": "male",
+    "num_customer_age": "28",
+    "BirthdayDate": "1996-11-05",
+    "LicenseDate": "2014-11-05",
+
+    "dsc_vehicle_maker": "AUDI",
+    "dsc_vehicle_model": "A4 Limousine",
+    "dt_vehicle_year_only": "2021",
+    "dsc_fuel_type": "Diesel",
+    "num_engine_power_kw": "110",
+    "hsn": "0588",
+    "tsn": "BVR",
+
+    "BonusMalusMTPL": "3",
+    "AnnualMileage": "22000",
+    "RegistrationDate": "2021-09-15",
+    "DateAcquisition": "2021-09-15",
+
+    "dsc_coverage": "base",
+
+    "License3Years": "Ja",
+    "InsuranceInLast10Years": "Ja",
+    "OtherPeopleDriving": "Nein",
+    "AdditionalDrivers": "Keine",
+    "VehicleUse": "Private",
+    "HowVehicleFinanced": "Eigenfinanziert",
+    "ParkingLot": "Straße",
+    "Unmarried": "Ja"
+  }
+]

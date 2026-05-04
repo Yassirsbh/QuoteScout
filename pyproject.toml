@@ -1,0 +1,32 @@
+[project]
+name = "quotescout"
+version = "1.0.0"
+description = "QuoteScout - Insurance Quote Scraping Portfolio Project"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    {name = "Yassine", email = "contact@example.com"}
+]
+dependencies = [
+    "requests (>=2.32.0,<3.0.0)",
+    "playwright (>=1.50.0,<2.0.0)",
+    "fastapi (>=0.115.0,<0.120.0)",
+    "uvicorn (>=0.34.0,<0.35.0)",
+    "beautifulsoup4 (>=4.12.0,<5.0.0)",
+    "tenacity (>=9.0.0,<10.0.0)",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.3.0"
+httpx = "^0.28.0"
+ruff = "^0.9.0"
+
+[tool.ruff.lint]
+select = ["I"]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
